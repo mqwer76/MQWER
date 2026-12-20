@@ -12,7 +12,8 @@ BIOS 平台：MRID6-23
 固件版本：MRID6_23_C_V02（BIOS 日期 2025-03-20，C 线）
 下载地址：无（官网、本仓库、公开搜索均查不到 C 线）
 信息来源：本机 BIOS 页面读数（出厂预装）；官方客服只提供 P 线 MRID6_23_P_V39
-补充：EC MRID6ECV01，AGESA DragonRangePI-FL1 1.0.0.3d，CPU 微码 0x0A601206
+补充：EC MRID6ECV01  AGESA DragonRangePI-FL1 1.0.0.3d  CPU 微码 0x0A601206
+
 客服提供的 P 线无法安装至 C 线的机器上 重启后会弹出安全策略阻止的情况 
 
 说明：
